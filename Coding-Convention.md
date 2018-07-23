@@ -1,10 +1,11 @@
 ## Java
 
-> nextstep.camp의 내용을 바탕으로 작성했습니다.
+> [nextstep.camp](https://nextstep.camp)의 내용을 바탕으로 작성했습니다.
 
-### 중요!!
+### 중요!! 🤔
 
-_**저장하기 전에 무조건 `alt + command + L` 활용해서 기본 컨벤션 맞추기!**_
+_**`alt⌥ + command⌘ + L` 활용해서 기본 컨벤션 맞추기!!**_
+_**`control⌃ + alt⌥ + O`로 import 최적화 하기!!**_
 
 #### Naming Convention
 
