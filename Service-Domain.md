@@ -6,8 +6,6 @@
 
 - 탈퇴한 User는 deleted 컬럼으로 구분한다.
 
-### 객체 설계
-
 ```java
 public class User {
     private Long id;
