@@ -16,4 +16,4 @@
 - Convention 관리
   - 서기(이혁진)가 기록하여 위키에 등록한다
 - 프로젝트 관리
-  - [프로젝트 관리 URL](https://github.com/unnies/baeminchan/wiki/6.-How-we-work%3F)
+  - [개발 프로세스](https://github.com/unnies/baeminchan/wiki/6.-How-we-work%3F)
