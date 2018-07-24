@@ -16,6 +16,4 @@
 - Convention 관리
   - 서기(이혁진)가 기록하여 위키에 등록한다
 - 프로젝트 관리
-  1. 언니쓰 팀 깃허브를 이용해서 프로젝트를 만들고 브랜치를 따서 PR보낸다 
-  2. 언니쓰 팀 깃허브에서 테크캠프 레퍼지토리에 PR날린다
-  3. 언니쓰 - [pair1_step1],  [pair2_step1] 브랜치를 만들고 작업한 뒤, 페어가 바뀔 때마다 origin에 푸쉬하는 형태로 관리한다
+  - [프로젝트 관리 URL](https://github.com/unnies/baeminchan/wiki/6.-How-we-work%3F)
